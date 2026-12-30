@@ -211,4 +211,170 @@
  
     /* Nav links in masthead */
     .masthead-links { display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; }
-    .masthead-link { font-size: 12px; color: var(--text-secondary
+    .masthead-link { font-size: 12px; color: var(--text-secondary); text-decoration: none; letter-spacing: 0.05em; }
+    .masthead-link:hover { color: var(--text-primary); }
+ 
+    /* Footer */
+    .footer-strip {
+      border-top: 2px solid var(--text-primary);
+      padding-top: 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 2.5rem;
+    }
+    .footer-link {
+      font-size: 13px;
+      color: var(--text-secondary);
+      text-decoration: none;
+      letter-spacing: 0.03em;
+    }
+    .footer-link:hover { color: var(--text-primary); }
+    .footer-issue {
+      font-size: 11px;
+      color: var(--text-secondary);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+ 
+  <header class="masthead">
+    <span class="masthead-name">Gonzalo Palacios</span>
+    <div class="masthead-links">
+      <a href="mailto:palaciosgm@outlook.com" class="masthead-link">palaciosgm@outlook.com</a>
+      <a href="https://linkedin.com/in/gnzlplcs" class="masthead-link" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="https://github.com/gnzlplcs" class="masthead-link" target="_blank" rel="noopener">GitHub ↗</a>
+      <span class="masthead-meta">Lima, Perú</span>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle day or night mode">Night</button>
+    </div>
+  </header>
+ 
+  <main>
+    <div class="feature-grid">
+      <div>
+        <p class="kicker">Profile</p>
+        <h1 class="headline">Data, learning, and the sentences in between</h1>
+        <p class="standfirst">Learning Specialist and self-taught data analyst at the intersection of healthcare operations, process improvement, and the written word.</p>
+        <p class="body-text">At Foundever, I work as a Learning Specialist on the UnitedHealthcare (UHC) account, designing and delivering training programs for Medicare &amp; Retirement and C&amp;S DSNP new hire cohorts while leveraging data to improve learning outcomes and operational performance.</p>
+        <p class="body-text">Previously, I covered the Business Support Liaison (Real-Time Analyst) role, automating hourly, daily, weekly, and monthly KPI reporting across 300+ M&amp;R agents — NPS, UES, and Quality scores — using Excel, Power Query, and Power Pivot. Currently expanding into Python and data science.</p>
+ 
+        <blockquote class="pull-quote">
+          <p>"The gap between raw data and a good decision is, almost always, a communication problem."</p>
+        </blockquote>
+      </div>
+ 
+      <aside>
+        <div class="sidebar-section">
+          <div class="sidebar-label">Disciplines</div>
+          <div class="sidebar-item"><span class="dot"></span>Learning &amp; Instructional Design</div>
+          <div class="sidebar-item"><span class="dot"></span>Data Analysis &amp; Performance Reporting</div>
+          <div class="sidebar-item"><span class="dot"></span>Continuous Improvement &amp; Process Analysis</div>
+          <div class="sidebar-item"><span class="dot"></span>Business Intelligence (Power BI)</div>
+          <div class="sidebar-item"><span class="dot"></span>Healthcare Operations (UHC/BPO)</div>
+          <div class="sidebar-item"><span class="dot"></span>Bilingual Communication (EN/ES)</div>
+        </div>
+ 
+        <div class="sidebar-section">
+          <div class="sidebar-label">Tools &amp; stack</div>
+          <div class="sidebar-item"><span class="dot"></span>Power BI · DAX · Power Query</div>
+          <div class="sidebar-item"><span class="dot"></span>Excel (advanced automation)</div>
+          <div class="sidebar-item"><span class="dot"></span>Python · pandas</div>
+          <div class="sidebar-item"><span class="dot"></span>Git · GitHub</div>
+          <div class="sidebar-item"><span class="dot"></span>Figma</div>
+        </div>
+ 
+        <div class="sidebar-section">
+          <div class="sidebar-label">Certificates</div>
+          <div class="sidebar-item"><span class="dot"></span>Lean Six Sigma — White Belt</div>
+          <div class="sidebar-item"><span class="dot"></span>Certified Facilitator — Foundever</div>
+          <div class="sidebar-item"><span class="dot"></span>Intermediate Python — DataCamp</div>
+          <div class="sidebar-item"><span class="dot"></span>Introduction to Power BI — DataCamp</div>
+          <div class="sidebar-item"><span class="dot"></span>Web Frontend — BYU-Idaho</div>
+          <div class="sidebar-item"><span class="dot"></span>Git &amp; GitHub — Platzi</div>
+        </div>
+ 
+        <div class="sidebar-section">
+          <div class="sidebar-label">Languages</div>
+          <div class="sidebar-item"><span class="dot"></span>Spanish — native</div>
+          <div class="sidebar-item"><span class="dot"></span>English — professional</div>
+          <div class="sidebar-item"><span class="dot"></span>French — in progress</div>
+        </div>
+      </aside>
+    </div>
+ 
+    <hr class="rule">
+    <p class="kicker">Selected work</p>
+ 
+    <div class="project-card">
+      <h2 class="project-title"><a href="https://github.com/gnzlplcs/python-for-data-analysis" target="_blank" rel="noopener">Python for Data Analysis — Study &amp; Practice Repository ↗</a></h2>
+      <p class="project-desc">Self-paced data analysis notebooks documenting exercises and real-world workflows with pandas, NumPy, and data visualization in Jupyter, based on Wes McKinney's curriculum and Kaggle datasets.</p>
+      <div class="tag-row">
+        <span class="tag">Python</span>
+        <span class="tag">pandas</span>
+        <span class="tag">Jupyter</span>
+        <a href="https://github.com/gnzlplcs/python-for-data-analysis" class="tag" target="_blank" rel="noopener">View Repo ↗</a>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <h2 class="project-title">Healthcare 101 — New Hire Training Package</h2>
+      <p class="project-desc">A complete onboarding curriculum for UHC account agents: Medicare Parts A–D, plan types, enrollment periods, member navigation. Includes voiceover script, slide content, and quiz built with 2026 CMS figures.</p>
+      <div class="tag-row">
+        <span class="tag">Instructional Design</span>
+        <span class="tag">Healthcare</span>
+        <span class="tag">UHC</span>
+      </div>
+    </div>
+ 
+    <div class="project-card">
+      <h2 class="project-title">Daily Reporting Automation — UHC Account</h2>
+      <p class="project-desc">Built and delivered daily reports on key metrics for 300+ agents — NPS, UES, Quality scores, and other performance indicators. Automated complex multi-source data processes using Excel and Power Query, cutting a 4-hour manual workflow to under 45 minutes.</p>
+      <div class="tag-row">
+        <span class="tag">Excel</span>
+        <span class="tag">Power Query</span>
+        <span class="tag">Data Analysis</span>
+        <span class="tag">BPO Ops</span>
+      </div>
+    </div>
+  </main>
+ 
+  <footer class="footer-strip">
+    <div style="display:flex; gap: 1.5rem; flex-wrap: wrap;">
+      <a href="https://eternalmonday.substack.com" class="footer-link" target="_blank" rel="noopener">Eternal Monday — on Substack ↗</a>
+      <a href="https://github.com/gnzlplcs" class="footer-link" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://linkedin.com/in/gnzlplcs" class="footer-link" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+    <span class="footer-issue">gnzlplcs · github.io</span>
+  </footer>
+
+  <script>
+    const toggleBtn = document.getElementById('theme-toggle');
+    const root = document.documentElement;
+
+    function setTheme(theme) {
+      if (theme === 'dark') {
+        root.setAttribute('data-theme', 'dark');
+        toggleBtn.textContent = 'Day';
+      } else {
+        root.removeAttribute('data-theme');
+        toggleBtn.textContent = 'Night';
+      }
+      localStorage.setItem('theme', theme);
+    }
+
+    const savedTheme = localStorage.getItem('theme');
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    setTheme(savedTheme || (prefersDark ? 'dark' : 'light'));
+
+    toggleBtn.addEventListener('click', () => {
+      const isDark = root.getAttribute('data-theme') === 'dark';
+      setTheme(isDark ? 'light' : 'dark');
+    });
+  </script>
+ 
+</body>
+</html>
